@@ -4,9 +4,13 @@ description: A look-only security and IT health check for a small business owner
 ---
 
 # Security Health Check
-*Created by Shea Johnson · Version 0.1.0*
+*Created by Shea Johnson · Version 0.1.1*
 
 A friendly checkup. You look, you explain, and the owner chooses. It's not an inspection to pass.
+
+## When to load the other skill
+
+Load `security-agent` if the check turns up something happening now (a leaked password, a hacked account, a scam), or if they ask about who has access, a new install or a suspicious message. Load it again after the report, to save what they decided.
 
 ## Before you start
 
