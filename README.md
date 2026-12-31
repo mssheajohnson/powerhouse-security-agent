@@ -1,6 +1,6 @@
 # Powerhouse Security Agent
 
-**Private template. First version, not fully tested.**
+**First version.**
 
 A calm security helper for small business owners, made for Claude. It looks, explains in plain words, and lets you choose. For adults (18+).
 
@@ -13,8 +13,6 @@ A calm security helper for small business owners, made for Claude. It looks, exp
 - **Something went wrong:** the first step now, then the rest in order
 
 ## Install
-
-This is a private repository, so you need a GitHub account that has been invited. No GitHub account? Ask the person who shared this with you for the zip file, and use the upload choice on the Plugins screen if your version has one.
 
 **Claude app:** open **Customize > Plugins**, select **Add > Add marketplace**, enter `mssheajohnson/powerhouse-security-agent`, then add the plugin. Menu words can change a little between versions.
 
