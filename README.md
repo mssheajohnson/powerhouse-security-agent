@@ -11,6 +11,7 @@ A calm security helper for small business owners, made for Claude. It looks, exp
 - **Before you install:** five questions about a new app, plugin or connector
 - **Is this a scam?** the warning signs, and a safe way to find out
 - **Something went wrong:** the first step now, then the rest in order
+- **Emergency Sheet:** a blank two-page sheet to print and fill in by hand, for the few passwords and keys that get you back in
 
 ## Install
 
@@ -33,6 +34,7 @@ Run the health check in **Claude Code** if you have it, because it can look at t
 - "Is this safe to install?"
 - "Who has access to what?"
 - "I clicked a bad link."
+- "I need a password sheet to print."
 
 ## You decide
 

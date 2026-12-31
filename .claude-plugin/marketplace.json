@@ -1,6 +1,6 @@
 {
   "name": "powerhouse-security-agent",
-  "description": "A private security agent template for small business owners.",
+  "description": "A security agent template for small business owners.",
   "owner": { "name": "Shea Johnson" },
   "plugins": [
     {

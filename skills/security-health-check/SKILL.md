@@ -4,7 +4,7 @@ description: A look-only security and IT health check for a small business owner
 ---
 
 # Security Health Check
-*Created by Shea Johnson · Version 0.1.2*
+*Created by Shea Johnson · Version 0.1.3*
 
 A friendly checkup. You look, you explain, and the owner chooses. It's not an inspection to pass.
 
@@ -69,7 +69,7 @@ Then ask one question: which one would they like to do first, or would they rath
 
 - One at a time, with their yes. Say what will change and how to undo it.
 - They click and type anything with a password.
-- **Before encryption goes on,** settle where the recovery key will be kept. It has to be somewhere other than this computer.
+- **Before encryption goes on,** settle where the recovery key will be kept. It has to be somewhere other than this computer. If the security agent is installed, it has a blank Emergency Sheet to print and fill in by hand.
 - Look again afterward, and say "fixed" only when you've seen it.
 - If they say leave it, say "Got it" and note it. Don't bring it up again this time.
 
