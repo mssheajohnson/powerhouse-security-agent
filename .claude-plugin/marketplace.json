@@ -1,0 +1,12 @@
+{
+  "name": "powerhouse-security-agent",
+  "description": "A private security agent template for small business owners.",
+  "owner": { "name": "Shea Johnson" },
+  "plugins": [
+    {
+      "name": "powerhouse-security-agent",
+      "source": "./",
+      "description": "A security health check, scam help and calm first steps for small business owners (18+)."
+    }
+  ]
+}

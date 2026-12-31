@@ -1,0 +1,8 @@
+{
+  "name": "powerhouse-security-agent",
+  "displayName": "Powerhouse Security Agent",
+  "version": "0.1.0",
+  "description": "A calm security helper for small business owners. Runs a look-only health check on the computer and the AI setup, lists who can do what, checks a new app before it's installed, helps spot scams, and gives first steps when something goes wrong. For adults (18+).",
+  "author": { "name": "Shea Johnson" },
+  "keywords": ["security", "health-check", "small-business", "scams", "permissions", "backup"]
+}
