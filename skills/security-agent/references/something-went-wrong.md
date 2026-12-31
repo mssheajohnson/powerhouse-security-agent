@@ -5,7 +5,13 @@ Give the first step alone. Wait for "done". Then the next. Write what happened a
 Use a different, clean device to change passwords if this computer might be infected.
 
 ## Money was sent to a scammer
-1. **Call the bank, card company or payment app now,** using the number on the card or the official app. Ask them to stop or reverse it. Minutes matter.
+1. **Call the bank, card company or payment app now,** using the number on the card or the official app. Say it was a scam and ask them to stop or reverse it. Minutes matter. Who to call depends on how it was paid:
+   - **Card:** the bank or card company.
+   - **Bank transfer or Zelle:** the bank or credit union.
+   - **Wire:** the wire company, or the bank that sent it.
+   - **Gift card:** the company that issued the card. Keep the card and the receipt.
+   - **Payment app:** the app, and the bank or card linked to it.
+   - **Crypto:** the exchange or the machine's operator. It's often hard to get back, so say so kindly.
 2. Save the messages, names, amounts and times.
 3. Report it (see the list in `is-this-a-scam.md`).
 4. Expect a second scam: someone offering to get the money back for a fee.

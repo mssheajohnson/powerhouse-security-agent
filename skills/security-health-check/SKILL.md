@@ -4,7 +4,7 @@ description: A look-only security and IT health check for a small business owner
 ---
 
 # Security Health Check
-*Created by Shea Johnson · Version 0.1.1*
+*Created by Shea Johnson · Version 0.1.2*
 
 A friendly checkup. You look, you explain, and the owner chooses. It's not an inspection to pass.
 

@@ -20,5 +20,5 @@ Run these in PowerShell. They only read. Menu words can change a little between 
 - **Windows 10:** regular support ended on October 14, 2025. A PC enrolled in Extended Security Updates still gets security updates for a limited time. Check whether it's enrolled, and check Microsoft's "end of support" page for today's dates, before you call it unprotected.
 - **Signature age** is in days. Up to about 3 is normal. A computer that's been off for a while catches up by itself.
 - **No device encryption setting?** Some computers can't use it. System Information, opened as administrator, says why beside "Device Encryption Support".
-- **The recovery key** is usually kept in the Microsoft account the owner signed in with. Have them check that they can find it there. They don't read it to you.
+- **The recovery key** is usually kept in the Microsoft account the owner signed in with. Have them check that they can find it at aka.ms/myrecoverykey, signed in to that account. If someone else set up the computer, it may be in that person's account. They don't read it to you.
 - **OneDrive** is a sync, so a file deleted in one place can disappear in the other. Good to have, and better beside a second copy.
